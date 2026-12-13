@@ -1,0 +1,29 @@
+// Three-theme palette. Swatches are fixed constants (not vars) so the
+// theme-transition veil can show the *previous* theme color while vars flip.
+@use 'tokens';
+
+html[data-theme='obsidian'] {
+  --bg: #0a0b0d;
+  --fg: #f2f2f0;
+  --accent: #34d399;
+}
+
+html[data-theme='alabaster'] {
+  --bg: #f4f3ef;
+  --fg: #111215;
+  --accent: #e11d48;
+}
+
+html[data-theme='cachy'] {
+  --bg: #081214;
+  --fg: #e6f4f1;
+  --accent: #2dd4bf;
+}
+
+html {
+  --muted: color-mix(in srgb, var(--fg) 55%, transparent);
+  --line: color-mix(in srgb, var(--fg) 14%, transparent);
+  --surface: color-mix(in srgb, var(--fg) 4%, transparent);
+  background: var(--bg);
+  color: var(--fg);
+}
