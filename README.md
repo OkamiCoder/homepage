@@ -40,7 +40,7 @@ src/styles/                    # tokens, themes, reset, animations, main
 `CACHY` (#081214 / #E6F4F1 / #2DD4BF). Cycled from the HUD with a circular clip-path
 transition; disabled under `prefers-reduced-motion`.
 
-### Portrait asset
+## Portrait asset
 
 The hero portrait expects `public/assets/okami.jpg` (4:5). Until the real photo is
 added, the hero shows a 狼 kanji placeholder block instead — add the file and it
