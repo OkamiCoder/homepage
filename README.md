@@ -10,7 +10,7 @@ manifesto, and a skills matrix — three switchable themes, no trackers.
 - GSAP + ScrollTrigger (hero scroll, manifesto word scrub), Lenis (smooth scroll)
 - SASS with CSS custom properties for theming
 - lucide-react icons, JetBrains Mono / Space Grotesk / Instrument Serif fonts
-      
+       
 ## Commands
 
 ```sh
