@@ -5,7 +5,7 @@ Editorial developer portfolio for Okami (web & CLI developer, CachyOS): a biling
 manifesto, and a skills matrix — three switchable themes, no trackers.
 
 ## Stack
- 
+  
 - React 18 + TypeScript + Vite (base path `/homepage/`)
 - GSAP + ScrollTrigger (hero scroll, manifesto word scrub), Lenis (smooth scroll)
 - SASS with CSS custom properties for theming
